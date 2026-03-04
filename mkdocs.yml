@@ -1,0 +1,87 @@
+site_name: Project Name Documentation
+site_description: Documentation for Project Name
+site_author: Coffee Code Philly Accelerator
+site_url: https://coffee-code-philly-accelerator.github.io/PROJECT-NAME/
+
+repo_name: Coffee-Code-Philly-Accelerator/PROJECT-NAME
+repo_url: https://github.com/Coffee-Code-Philly-Accelerator/PROJECT-NAME
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+plugins:
+  - search
+  - mkdocstrings:
+      default_handler: python
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+  - attr_list
+  - md_in_html
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - User Guide:
+    - Installation: user-guide/installation.md
+    - Configuration: user-guide/configuration.md
+    - Usage: user-guide/usage.md
+  - Developer Guide:
+    - Development Setup: developer-guide/setup.md
+    - Architecture: developer-guide/architecture.md
+    - Contributing: developer-guide/contributing.md
+  - API Reference: api/reference.md
+  - FAQ: faq.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Coffee-Code-Philly-Accelerator
+    - icon: fontawesome/solid/globe
+      link: https://phillycodes.rsvp
+  analytics:
+    provider: google
+    property: G-XXXXXXXXXX  # Replace with your Google Analytics ID
+
+copyright: Copyright &copy; 2026 Coffee Code Philly Accelerator
